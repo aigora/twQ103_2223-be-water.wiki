@@ -1,4 +1,4 @@
-En esta página, explicaremos de forma detallada el funcionamiento del código realizado para el programa.
+En esta página, explicaremos de forma detallada el funcionamiento del código realizado para el programa, explicando con ayuda de las imágenes cada parte del mismo.
 
 Para comenzar, introducimos los include necesarios para el mismo, siendo el primero empleado para manipular ficheros, incluir archivos...el segundo para controlar procesos, siendo el último el empleado para añadir tildes y la letra ñ.
 
