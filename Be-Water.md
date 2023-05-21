@@ -84,9 +84,18 @@ Una vez hemos añadido los datos, pasaremos a analizar a los mismos.
  
  -Para estudiar las opciones dadas en el menú, representaremos un switch-case donde cada 'caso' representará el código de cada opción.
 
-  En el caso 1, daremos a elegir entre máximo y mínimo y calculándolo mediante un bucle for que guarde la posición de dicho máximo.
+  En el caso 1, daremos a elegir entre máximo y mínimo y calculándolo mediante un bucle for que guarde la posición de dicho máximo, así como cual es el 
+  mayor valor de pH.
 
-  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/e107379f-2b4b-403d-bdd0-2be59c720d05)
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/8e9c8a56-48ab-4836-be0c-ff1f7f7c860e)
+
+  Después de esto, haremos unos bucles que nos permitan calcular los valores máximos.  
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/070f3267-4c6f-43c9-b6ea-f626aebbbd40)
+
+  Para finalizar este caso, imprimiremos en pantalla los resultados.
+  
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/cf3d03d4-675f-496d-a9d1-2ec1e6e057c6)
 
   En el caso 2, se calculará la media del parámetro a escoger.
 
