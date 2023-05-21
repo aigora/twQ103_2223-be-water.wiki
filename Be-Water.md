@@ -23,6 +23,7 @@ En base a las estructuras, comenzaremos a realizar las funciones necesarias.
    - A continuación, realizaremos la función que imprima el nombre del fichero, siendo dependiente de la otra estructura realizada con anterioridad, de 
      la forma.
      
+
     ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/f88c498b-8a09-4cbb-8517-f1ee09422780)
 
 
@@ -61,6 +62,7 @@ Una vez realizadas, comenzaremos a añadir datos,  para ello tendremos que defin
 Una vez hemos añadido los datos, pasaremos a analizar a los mismos.
     
      -Comenzaremos declarando las variables, estructuras implicadas,etc.
+
 
       ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/7ec4cb65-6b33-4fbb-992f-7e163c1f7eb1)
 
