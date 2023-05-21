@@ -97,6 +97,14 @@ Una vez hemos añadido los datos, pasaremos a analizar a los mismos.
   
   ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/cf3d03d4-675f-496d-a9d1-2ec1e6e057c6)
 
+  Por otro lado, para calcular el mínimo será empleando bucles de la siguiente manera.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/ac8b6b82-8941-4b5d-b086-daee2d4d9d20)
+
+  Teniendo que imprimirlos por pantalla.
+  
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/9bc35fae-0465-4d0d-a83a-66beb8faffec)
+
   En el caso 2, se calculará la media del parámetro a escoger.
 
   ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/acb8840d-4ed9-40b2-a616-09e31b001c0f)
