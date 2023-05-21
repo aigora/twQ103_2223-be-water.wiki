@@ -23,8 +23,7 @@ En base a las estructuras, comenzaremos a realizar las funciones necesarias.
    - A continuación, realizaremos la función que imprima el nombre del fichero, siendo dependiente de la otra estructura realizada con anterioridad, de 
      la forma.
      
-
-    ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/f88c498b-8a09-4cbb-8517-f1ee09422780)
+     ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/f88c498b-8a09-4cbb-8517-f1ee09422780)
 
 
 Una vez realizadas, comenzaremos a añadir datos,  para ello tendremos que definir variables (año fichero, mes fichero...) así como asegurándonos de que todos los ficheros tengan el mismo nombre.
@@ -61,10 +60,15 @@ Una vez realizadas, comenzaremos a añadir datos,  para ello tendremos que defin
 
 Una vez hemos añadido los datos, pasaremos a analizar a los mismos.
     
-     -Comenzaremos declarando las variables, estructuras implicadas,etc.
-
+     - Comenzaremos declarando las variables, estructuras implicadas, etc.
 
       ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/7ec4cb65-6b33-4fbb-992f-7e163c1f7eb1)
+
+     - Como en la anterior función, volveremos a usar dos sentencias condicionales de tipo do-while que nos permitirá que no haya números negativos y que 
+       el número del mes tenga un valor real. 
+
+      ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/cf510c9a-fae0-4b2a-bdf0-5db99365e90d)
+
 
      
      
