@@ -23,7 +23,37 @@ En base a las estructuras, comenzaremos a realizar las funciones necesarias.
    - A continuación, realizaremos la función que imprima el nombre del fichero, siendo dependiente de la otra estructura realizada con anterioridad, de 
      la forma:
      
-    ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/6e3f11f9-16d7-4acc-9e95-6a3044ffe439)
+    ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/f3142bb8-9a7f-4dfe-94b4-d09369e2bdec)
+
+Una vez realizadas, comenzaremos a añadir datos,  para ello tendremos que definir variables (año fichero, mes fichero...) así como asegurándonos de que todos los ficheros tengan el mismo nombre.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/06bb984a-f618-4789-ae9c-5e560ed6076b)
+
+   - Dentro de esta misma función para añadir los datos, representaremos dos sentencias condicionales de tipo do-while.
+
+     La primera de ellas será la encargada de asegurar que no se utilicen números negativos en el programa.
+     
+     ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/52bb55eb-d244-40d9-99e6-ddb0d478475d)
+
+     La segunda de ellas nos facilitará el uso del programa requiriendo únicamente números reales de forma que se identifique el mes de forma más 
+     sencilla.
+
+     ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/7f9fd5df-a233-40fd-98d3-b88eb1f4bd94)
+
+   - A continuación, pediremos un barrio a elegir por el usuario, metiendo los datos en una variable para nombrar al fichero.
+
+     ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/f5cc7807-c7a1-42cb-b42e-b72e686cded4)
+  
+     Una vez guardados dichos datos, procederemos a crear el fichero.
+ 
+     ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/80e52d4d-50f2-45de-a65a-ff92126bc761)
+
+
+
+
+
+
+
 
 
 
