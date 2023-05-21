@@ -104,6 +104,21 @@ Una vez hemos añadido los datos, pasaremos a analizar a los mismos.
 
   ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/2c67cf9f-ed7f-4e83-9d4e-56d195eb6cf3)
 
+Estableceremos una guía mediante una función, con su menú y con su bucle que permita que la opción escogida esté presente dentro del mismo.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/0ba723c1-b038-4cbd-9825-b8e2fd7b431f)
+
+Relacionaremos la opción escogida de dicho parámetro con su fichero a archivar.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/60b9753b-122e-4583-b9e7-1f9f4d7ccdba)
+
+
+Al haber finalizado dicho switch-case, realizaremos una función que nos permita relacionar el carácter con el pH.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/9ee64404-f67e-48f6-b11d-f92f01c3e2e3)
+
+
+
 
 
 
