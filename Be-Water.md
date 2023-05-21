@@ -23,7 +23,8 @@ En base a las estructuras, comenzaremos a realizar las funciones necesarias.
    - A continuación, realizaremos la función que imprima el nombre del fichero, siendo dependiente de la otra estructura realizada con anterioridad, de 
      la forma:
      
-    ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/f3142bb8-9a7f-4dfe-94b4-d09369e2bdec)
+    ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/f88c498b-8a09-4cbb-8517-f1ee09422780)
+
 
 Una vez realizadas, comenzaremos a añadir datos,  para ello tendremos que definir variables (año fichero, mes fichero...) así como asegurándonos de que todos los ficheros tengan el mismo nombre.
 
@@ -47,6 +48,24 @@ Una vez realizadas, comenzaremos a añadir datos,  para ello tendremos que defin
      Una vez guardados dichos datos, procederemos a crear el fichero.
  
      ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/80e52d4d-50f2-45de-a65a-ff92126bc761)
+
+     Al haber creado el fichero, pediremos el número de fuentes, así como los parámetros, asegurándonos de que el valor del pH sea válido (entre 0  y 14) 
+     e introduciendo los valores pedidos al fichero y guardándolos en el mismo.
+
+     ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/09bfd75d-7025-4186-a6de-8b4117b8f79f)
+
+     Para finalizar con esta función, comprobaremos que el fichero se abre correctamente y lo cerraremos.
+
+     ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/231959a6-2354-48f2-bec3-47f92b9059e6)
+
+Una vez hemos añadido los datos, pasaremos a analizar a los mismos.
+    
+     -Comenzaremos declarando las variables, estructuras implicadas...
+
+      ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/7ec4cb65-6b33-4fbb-992f-7e163c1f7eb1)
+
+     
+     
 
 
 
