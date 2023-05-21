@@ -69,6 +69,52 @@ Una vez hemos añadido los datos, pasaremos a analizar a los mismos.
 
   ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/cf510c9a-fae0-4b2a-bdf0-5db99365e90d)
 
+ -A continuación pedimos de nuevo el nombre del barrio, buscamos el fichero y en caso de no existir lo mandamos al menú para que añada los datos.
+  
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/4626c277-c702-4403-8163-865d4b8efd07)
+
+ -Acto seguido, ignoramos la primera línea, pues el encabezado ya no nos sirve.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/92dbbaf8-8ba8-450e-86ee-1cbcc7dc7808)
+
+ -Al realizar esto, desplegamos un menú de 5 opciones a emplear, acompañado  de un bucle do-while que asegure que el número escogido esté entre ese 
+  número de opciones.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/7f6bcdeb-6a04-4942-96e3-a4ba84c73bd0)
+ 
+ -Para estudiar las opciones dadas en el menú, representaremos un switch-case donde cada 'caso' representará el código de cada opción.
+
+  En el caso 1, daremos a elegir entre máximo y mínimo y calculándolo mediante un bucle for que guarde la posición de dicho máximo.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/e107379f-2b4b-403d-bdd0-2be59c720d05)
+
+  En el caso 2, se calculará la media del parámetro a escoger.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/acb8840d-4ed9-40b2-a616-09e31b001c0f)
+
+  En el caso 3, escogeremos parámetro para ordenarlo de menor a mayor.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/cc2799a0-31fa-4f71-9993-d83b2709d6ff)
+
+  En el caso 4, elegiremos parámetro para ordenarlo de mayor a menor.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/d445804c-ce08-4724-ad0d-f311089a0d2d)
+
+  Siendo el caso resultante, el regreso al menú.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/2c67cf9f-ed7f-4e83-9d4e-56d195eb6cf3)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
      
