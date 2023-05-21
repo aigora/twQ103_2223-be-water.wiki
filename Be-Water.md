@@ -107,7 +107,11 @@ Una vez hemos añadido los datos, pasaremos a analizar a los mismos.
 
   En el caso 2, se calculará la media del parámetro a escoger.
 
-  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/acb8840d-4ed9-40b2-a616-09e31b001c0f)
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/23536884-6eb1-489d-85e1-3bb033a590a3)
+
+  A partir de ello, imprimimos resultados.
+
+  ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/c292169a-b6f5-487e-9b6e-e11242360c25)
 
   En el caso 3, escogeremos parámetro para ordenarlo de menor a mayor.
 
