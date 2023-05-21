@@ -117,6 +117,38 @@ Al haber finalizado dicho switch-case, realizaremos una función que nos permita
 
 ![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/9ee64404-f67e-48f6-b11d-f92f01c3e2e3)
 
+Al igual que hemos hecho con el pH, ahora ligaremos el parámetro de conductimetría a su fichero determinado.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/bb7bb4e5-6dd1-4927-9635-59636e664d8d)
+
+De la misma forma, realizaremos el mismo proceso con la turbidez.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/847d5eda-c81d-47da-8a9e-79989f994dc8)
+
+Para finalizar todos los parámetros, realizaremos la misma relación parámetro-fichero con los coloides.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/90d872a5-2c42-4532-b3e8-d960836763d2)
+
+Ahora nos disponemos a calcular mediante una función el pH máximo,  guardando la posición del mismo.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/26ec29f2-6fd2-4b97-936b-45543993b5bd)
+
+Para finalizar con el código, aquí está el cuerpo del programa.
+
+Por un lado tendremos la definición de variables, así como el menú de opciones generales del programa, incluyendo como siempre el menú que certifique que la opción escogida está dentro de las opciones a emplear.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/3de881d3-f555-4e3b-b799-ae29a31fe4d6)
+
+Por otro lado, tendremos el switch-case con las opciones generales del programa.
+
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/85b5f321-6fc1-4d96-a585-ab1d58a3a87d)
+![image](https://github.com/aigora/twQ103_2223-be-water/assets/60856311/b175c332-d9de-4b59-8d05-9dc2f3d3e3dc)
+
+
+
+
+
+
 
 
 
